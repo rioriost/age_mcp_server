@@ -41,6 +41,7 @@ telemetry = [
 dev = [
     "bandit>=1.9.4",
     "build>=1.2.2",
+    "docutils>=0.23.1",
     "twine>=6.1.0",
     "ruff>=0.12.0",
 ]
